@@ -1,0 +1,16 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://book-tracker-api-frnm.onrender.com/api/tags/",
+    "payload": {
+      "name": "инвалид-567c4753-34ac-45ee-8243-265cfa557d83"
+    }
+  },
+  "response": {
+    "status_code": 401,
+    "elapsed_ms": 215.0,
+    "body": {
+      "detail": "Учетные данные не были предоставлены."
+    }
+  }
+}
