@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://book-tracker-api-frnm.onrender.com/api/books/",
+    "payload": {
+      "title": "Естественный вздрагивать плод",
+      "author": "Нина Романовна Данилова",
+      "genre": "detective",
+      "year_published": 1967,
+      "cover_url": "https://dummyimage.com/952x758"
+    }
+  },
+  "response": {
+    "status_code": 401,
+    "elapsed_ms": 139.2,
+    "body": {
+      "detail": "Учетные данные не были предоставлены."
+    }
+  }
+}
