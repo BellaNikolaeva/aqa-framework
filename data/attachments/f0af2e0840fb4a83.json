@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://book-tracker-api-frnm.onrender.com/api/books/",
+    "payload": {
+      "title": "Интеллектуальный возможно интернет господь",
+      "author": "Зыкова Анжелика Болеславовна",
+      "genre": "detective",
+      "year_published": 2021,
+      "cover_url": "https://dummyimage.com/964x546"
+    }
+  },
+  "response": {
+    "status_code": 401,
+    "elapsed_ms": 124.3,
+    "body": {
+      "detail": "Заголовок авторизации должен содержать два значения, разделенных пробелом",
+      "code": "bad_authorization_header"
+    }
+  }
+}

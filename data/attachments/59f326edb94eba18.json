@@ -1,0 +1,16 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://book-tracker-api-frnm.onrender.com/api/tags/",
+    "payload": {
+      "name": "мгновение-82d54d1b-8397-40f9-a179-c18f72486357"
+    }
+  },
+  "response": {
+    "status_code": 401,
+    "elapsed_ms": 121.7,
+    "body": {
+      "detail": "Учетные данные не были предоставлены."
+    }
+  }
+}
