@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://book-tracker-api-frnm.onrender.com/api/books/",
+    "payload": {
+      "title": "Коробка актриса смелый",
+      "author": "Власов Исидор Венедиктович",
+      "genre": "sci_fi",
+      "year_published": 1956,
+      "cover_url": "https://placekitten.com/879/77"
+    }
+  },
+  "response": {
+    "status_code": 401,
+    "elapsed_ms": 187.7,
+    "body": {
+      "detail": "Учетные данные не были предоставлены."
+    }
+  }
+}
