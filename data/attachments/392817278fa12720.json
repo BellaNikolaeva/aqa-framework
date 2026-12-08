@@ -1,0 +1,16 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://book-tracker-api-frnm.onrender.com/api/tags/",
+    "payload": {
+      "name": "порода-64b79d21-2832-4db5-a25e-8eb8419a4535"
+    }
+  },
+  "response": {
+    "status_code": 401,
+    "elapsed_ms": 184.4,
+    "body": {
+      "detail": "Учетные данные не были предоставлены."
+    }
+  }
+}
