@@ -1,0 +1,16 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://book-tracker-api-frnm.onrender.com/api/tags/",
+    "payload": {
+      "name": "выгнать-a3b370b3-df0d-494c-9958-e2ee7cdacce5"
+    }
+  },
+  "response": {
+    "status_code": 401,
+    "elapsed_ms": 182.6,
+    "body": {
+      "detail": "Учетные данные не были предоставлены."
+    }
+  }
+}
