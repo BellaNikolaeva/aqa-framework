@@ -1,0 +1,16 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://book-tracker-api-frnm.onrender.com/api/tags/",
+    "payload": {
+      "name": "теория-ebbedcf3-555d-4f4d-9742-95b5d1fbd10f"
+    }
+  },
+  "response": {
+    "status_code": 401,
+    "elapsed_ms": 188.9,
+    "body": {
+      "detail": "Учетные данные не были предоставлены."
+    }
+  }
+}
