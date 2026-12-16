@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://book-tracker-api-frnm.onrender.com/api/books/",
+    "payload": {
+      "title": "Левый разводить",
+      "author": "Костин Евграф Феофанович",
+      "genre": "fantasy",
+      "year_published": 1990,
+      "cover_url": "https://dummyimage.com/903x888"
+    }
+  },
+  "response": {
+    "status_code": 401,
+    "elapsed_ms": 146.7,
+    "body": {
+      "detail": "Учетные данные не были предоставлены."
+    }
+  }
+}
