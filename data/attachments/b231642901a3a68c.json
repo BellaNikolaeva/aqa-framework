@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://book-tracker-api-frnm.onrender.com/api/books/",
+    "payload": {
+      "title": "Нажать хотеть очутиться",
+      "author": "Никифоров Кирилл Терентьевич",
+      "genre": "fantasy",
+      "year_published": 1999,
+      "cover_url": "https://placekitten.com/163/685"
+    }
+  },
+  "response": {
+    "status_code": 401,
+    "elapsed_ms": 120.6,
+    "body": {
+      "detail": "Учетные данные не были предоставлены."
+    }
+  }
+}

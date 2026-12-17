@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://book-tracker-api-frnm.onrender.com/api/books/",
+    "payload": {
+      "title": "Доставать ручей коричневый",
+      "author": "Зоя Александровна Архипова",
+      "genre": "non_fiction",
+      "year_published": 1978,
+      "cover_url": "https://dummyimage.com/338x68"
+    }
+  },
+  "response": {
+    "status_code": 401,
+    "elapsed_ms": 388.3,
+    "body": {
+      "detail": "Заголовок авторизации должен содержать два значения, разделенных пробелом",
+      "code": "bad_authorization_header"
+    }
+  }
+}
