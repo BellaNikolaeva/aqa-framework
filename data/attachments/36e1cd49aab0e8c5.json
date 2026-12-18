@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://book-tracker-api-frnm.onrender.com/api/books/",
+    "payload": {
+      "title": "Идея секунда даль",
+      "author": "Фортунат Бенедиктович Никитин",
+      "genre": "fantasy",
+      "year_published": 1973,
+      "cover_url": "https://placekitten.com/784/97"
+    }
+  },
+  "response": {
+    "status_code": 401,
+    "elapsed_ms": 136.2,
+    "body": {
+      "detail": "Учетные данные не были предоставлены."
+    }
+  }
+}
