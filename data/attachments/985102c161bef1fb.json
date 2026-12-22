@@ -1,0 +1,16 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://book-tracker-api-frnm.onrender.com/api/tags/",
+    "payload": {
+      "name": "монета-b6463c26-400b-4a75-9fe2-fb3fbde58c7f"
+    }
+  },
+  "response": {
+    "status_code": 401,
+    "elapsed_ms": 254.5,
+    "body": {
+      "detail": "Учетные данные не были предоставлены."
+    }
+  }
+}
