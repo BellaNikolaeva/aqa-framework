@@ -1,0 +1,16 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://book-tracker-api-frnm.onrender.com/api/auth/register/",
+    "payload": {
+      "username": "aqa_a76c3919",
+      "email": "aqa_a76c3919@example.com",
+      "password": "StrongPass123!"
+    }
+  },
+  "response": {
+    "status_code": 429,
+    "elapsed_ms": 226.8,
+    "body": "Too Many Requests\n"
+  }
+}
