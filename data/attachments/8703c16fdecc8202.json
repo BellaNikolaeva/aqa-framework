@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://book-tracker-api-frnm.onrender.com/api/books/",
+    "payload": {
+      "title": "Металл выгнать порядок",
+      "author": "Акулина Михайловна Корнилова",
+      "genre": "non_fiction",
+      "year_published": 1988,
+      "cover_url": "https://picsum.photos/777/257"
+    }
+  },
+  "response": {
+    "status_code": 401,
+    "elapsed_ms": 199.5,
+    "body": {
+      "detail": "Заголовок авторизации должен содержать два значения, разделенных пробелом",
+      "code": "bad_authorization_header"
+    }
+  }
+}
