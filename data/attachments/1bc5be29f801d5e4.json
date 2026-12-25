@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://book-tracker-api-frnm.onrender.com/api/books/",
+    "payload": {
+      "title": "Лететь рис решение",
+      "author": "Беспалов Онуфрий Марсович",
+      "genre": "fantasy",
+      "year_published": 1980,
+      "cover_url": "https://placekitten.com/672/915"
+    }
+  },
+  "response": {
+    "status_code": 401,
+    "elapsed_ms": 160.5,
+    "body": {
+      "detail": "Учетные данные не были предоставлены."
+    }
+  }
+}
