@@ -1,0 +1,16 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://book-tracker-api-frnm.onrender.com/api/tags/",
+    "payload": {
+      "name": "ленинград-9fe1a375-07ae-44c4-b0a9-6431a1422e04"
+    }
+  },
+  "response": {
+    "status_code": 401,
+    "elapsed_ms": 191.1,
+    "body": {
+      "detail": "Учетные данные не были предоставлены."
+    }
+  }
+}
