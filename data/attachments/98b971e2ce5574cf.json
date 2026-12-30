@@ -1,0 +1,16 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://book-tracker-api-frnm.onrender.com/api/tags/",
+    "payload": {
+      "name": "наслаждение-57d458ed-4adc-48ed-bbba-de67af8822df"
+    }
+  },
+  "response": {
+    "status_code": 401,
+    "elapsed_ms": 137.5,
+    "body": {
+      "detail": "Учетные данные не были предоставлены."
+    }
+  }
+}
